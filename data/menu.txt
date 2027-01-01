@@ -1,0 +1,4 @@
+croissant,3.50
+sourdough loaf,7.00
+cinnamon roll,4.25
+baguette,3.00

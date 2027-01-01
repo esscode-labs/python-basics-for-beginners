@@ -1,0 +1,3 @@
+# Read the traceback in the lab README and fill the two values.
+error_type: <the error name on the last line>
+line: <the line number where it failed>
